@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Wedding of Adam & Hawa</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="cover">
+
+  <audio id="bg-music" src="assets/audio/music.mp3" loop></audio>
+
+  <div class="cover-content">
+    <p class="subtitle">The Wedding Of</p>
+    <h1 class="title">Adam & Hawa</h1>
+    <p class="date">05 • 05 • 2050</p>
+
+    <button class="btn-open" onclick="openInvitation()">
+      Buka Undangan
+    </button>
+  </div>
+
+  <script>
+    function openInvitation() {
+      const music = document.getElementById("bg-music");
+      music.play();
+
+      const params = window.location.search;
+      window.location.href = "home.html" + params;
+    }
+  </script>
+
+</body>
+</html>
